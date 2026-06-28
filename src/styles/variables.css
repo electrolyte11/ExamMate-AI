@@ -1,0 +1,22 @@
+:root {
+  --bg-main: #070816;
+  --bg-card: rgba(255, 255, 255, 0.07);
+  --bg-card-strong: rgba(255, 255, 255, 0.12);
+
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+
+  --purple: #7c3aed;
+  --blue: #2563eb;
+  --cyan: #06b6d4;
+  --green: #22c55e;
+
+  --border-soft: rgba(255, 255, 255, 0.12);
+  --shadow-glow: 0 0 60px rgba(124, 58, 237, 0.35);
+
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 32px;
+
+  --max-width: 1180px;
+}
